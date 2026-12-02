@@ -1,0 +1,23 @@
+{
+    "app_description": {
+        "message": "Reloj digital con diseños coloridos y reloj con nueva pestaña abierta"
+    },
+    "app_name": {
+        "message": "Klak - Nueva pestaña"
+    },
+    "hours": {
+        "message": "24 horas"
+    },
+    "new_time": {
+        "message": "Ahora puedes seleccionar 12 o 24 horas"
+    },
+    "app_short_name": {
+        "message": "reloj"
+    },
+    "themes": {
+        "message": "temas"
+    },
+    "fullscreen": {
+        "message": "Full screen"
+    }
+}

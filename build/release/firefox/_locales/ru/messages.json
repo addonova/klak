@@ -1,0 +1,23 @@
+{
+    "app_description": {
+        "message": "Цифровые часы с красочным дизайном и открыть новую вкладку часов"
+    },
+    "app_name": {
+        "message": "Klak - Новая вкладка"
+    },
+    "hours": {
+        "message": "24 часа"
+    },
+    "new_time": {
+        "message": "Теперь вы можете выбрать 12 или 24 часа"
+    },
+    "app_short_name": {
+        "message": "часы"
+    },
+    "themes": {
+        "message": "темы"
+    },
+    "fullscreen": {
+        "message": "Full screen"
+    }
+}

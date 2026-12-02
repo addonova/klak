@@ -1,2 +1,2 @@
-# klak
-Browser Extension — Digital Clock With Colorful Designs and open new tab clock
+# klak-newtab
+Digital Clock With Colorfull Designs and open new tab clock.
