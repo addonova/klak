@@ -26,8 +26,6 @@ Klak is a minimal, customizable new-tab browser extension with a digital clock a
 - `public/icons/` — extension icons, theme preview SVGs, waves/fullscreen icons.
 - `public/fonts/` — theme fonts.
 - `public/themes/` — compiled stable theme CSS loaded dynamically at runtime.
-- `scripts/fix-theme-css.mjs` — inlines theme SCSS imports and normalizes asset paths.
-- `demo/klak-main/` — original source/reference snapshot.
 
 ## Notes
 
