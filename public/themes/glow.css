@@ -102,6 +102,32 @@
   color: #FFFFFF;
 }
 
+.hand.hour {
+  width: 8px;
+  margin-left: -4px;
+  background: #03a9f4;
+  box-shadow: 0 0 12px #03a9f4, 0 0 24px #03a9f4;
+}
+
+.hand.minute {
+  width: 5px;
+  margin-left: -2.5px;
+  background: #f441a4;
+  box-shadow: 0 0 12px #f441a4, 0 0 24px #f441a4;
+}
+
+.hand.second {
+  width: 2px;
+  margin-left: -1px;
+  background: #ffeb3b;
+  box-shadow: 0 0 12px #ffeb3b, 0 0 24px #ffeb3b;
+}
+
+.clock-center {
+  background: #ffffff;
+  box-shadow: 0 0 12px #03a9f4, 0 0 24px #f441a4;
+}
+
 @keyframes animate {
   0% {
     background-position: 0%;
