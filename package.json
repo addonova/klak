@@ -18,9 +18,9 @@
     "validate": "addonova validate"
   },
   "dependencies": {
-    "@addonova/browser": "file:../browser"
+    "@addonova/browser": "^0.3.0"
   },
   "devDependencies": {
-    "addonova": "1.1.0"
+    "addonova": "1.1.1"
   }
 }
