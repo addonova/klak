@@ -12,7 +12,7 @@
     "url": "git+https://github.com/code-hemu/klak-newtab.git"
   },
   "scripts": {
-    "dev": "addonova dev",
+    "dev": "addonova dev --browser chrome",
     "build": "addonova clean && addonova build",
     "pack": "addonova pack",
     "validate": "addonova validate"
