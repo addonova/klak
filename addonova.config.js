@@ -3,7 +3,7 @@ import { defineConfig } from 'addonova';
 export default defineConfig({
   browsers: ['chrome', 'edge', 'firefox', 'naver'],
   browserApi: 'bundle',
-  minify: false,
+  minify: true,
   sourcemap: false,
   manifest: ({ browser, mode }) => {
     const base = {
