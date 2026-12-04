@@ -38,3 +38,28 @@ body {
   font-family: "tea", cursive;
   color: #4B4B4B;
 }
+
+.hand.hour {
+  width: 7px;
+  margin-left: -3.5px;
+  height: 25%;
+  background: #4B4B4B;
+}
+
+.hand.minute {
+  width: 5px;
+  margin-left: -2.5px;
+  background: #F0A66F;
+}
+
+.hand.second {
+  width: 2px;
+  height: 38%;
+  margin-left: -1px;
+  background: #B8AFEF;
+}
+
+.clock-center {
+  background: #4B4B4B;
+  box-shadow: 0 0 0 4px #F4EBE7;
+}
