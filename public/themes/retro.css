@@ -97,3 +97,29 @@
   font-family: "retro", cursive;
   color: #FFFFFF;
 }
+
+.hand.hour {
+  width: 8px;
+  margin-left: -4px;
+  background: linear-gradient(180deg, #FFEF00, #FE3851);
+  box-shadow: 0 0 12px #FE3851;
+}
+
+.hand.minute {
+  width: 5px;
+  margin-left: -2.5px;
+  background: linear-gradient(180deg, #E425EF, #FFEF00);
+  box-shadow: 0 0 12px #E425EF;
+}
+
+.hand.second {
+  width: 2px;
+  margin-left: -1px;
+  background: #E425EF;
+  box-shadow: 0 0 10px #E425EF;
+}
+
+.clock-center {
+  background: #FFEF00;
+  box-shadow: 0 0 15px #E425EF;
+}
