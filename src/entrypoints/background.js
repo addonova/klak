@@ -3,6 +3,10 @@ import { defineBackground } from 'addonova/defines';
 
 const DEFAULT_SIZE = { width: 1400, height: 800 };
 
+function isAutomated() {
+  return typeof navigator !== 'undefined' && navigator.webdriver === true;
+}
+
 async function getStorage(key) {
   const result = await storage.local.get(key);
   return result[key];
@@ -73,7 +77,7 @@ async function focusOrCreateInterface() {
 async function openWelcomeTab(reason) {
   const manifest = runtime.getManifest();
   const homepage = manifest.homepage_url;
-  if (!homepage) return;
+  if (!homepage || isAutomated()) return;
 
   const [activeTab] = await tabs.query({ active: true, currentWindow: true });
   const previousVersion = (await getStorage('lastupdate')) ?? 0;
@@ -119,13 +123,15 @@ export default defineBackground(() => {
   });
 
   // Keep uninstall URL in sync when background starts.
-  try {
-    const homepage = runtime.getManifest().homepage_url;
-    if (homepage && runtime.setUninstallURL) {
-      void runtime.setUninstallURL(homepage);
+  if (!isAutomated()) {
+    try {
+      const homepage = runtime.getManifest().homepage_url;
+      if (homepage && runtime.setUninstallURL) {
+        void runtime.setUninstallURL(homepage);
+      }
+    } catch (error) {
+      console.error('Klak uninstall URL failed', error);
     }
-  } catch (error) {
-    console.error('Klak uninstall URL failed', error);
   }
 
   void actionApi;
