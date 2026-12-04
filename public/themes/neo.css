@@ -20,3 +20,30 @@
   font-family: "neo", cursive;
   color: #8B90A3;
 }
+
+.hand.hour {
+  width: 9px;
+  margin-left: -4.5px;
+  border-radius: 6px;
+  background: #C3C7D1;
+  box-shadow: 3px 3px 6px #A6ABBD, -3px -3px 6px #FAFBFF;
+}
+
+.hand.minute {
+  width: 6px;
+  margin-left: -3px;
+  border-radius: 6px;
+  background: #A9AEBE;
+  box-shadow: 3px 3px 6px #A6ABBD, -3px -3px 6px #FAFBFF;
+}
+
+.hand.second {
+  width: 3px;
+  margin-left: -1.5px;
+  background: #ff6b6b;
+}
+
+.clock-center {
+  background: #EBECF0;
+  box-shadow: 4px 4px 8px #A6ABBD, -4px -4px 8px #FAFBFF;
+}
