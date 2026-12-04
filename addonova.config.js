@@ -4,6 +4,7 @@ export default defineConfig({
   browsers: ['chrome', 'edge', 'firefox', 'naver'],
   browserApi: 'bundle',
   minify: false,
+  sourcemap: false,
   manifest: ({ browser }) => {
     const base = {
       name: '__MSG_app_name__',
@@ -13,20 +14,10 @@ export default defineConfig({
       homepage_url: 'https://www.codehemu.in/2025/10/wave-clock.html',
       permissions: ['storage'],
       short_name: '__MSG_app_short_name__',
-      icons: {
-        32: 'icons/32.png',
-        48: 'icons/48.png',
-        64: 'icons/64.png',
-        128: 'icons/128.png',
-      },
+      icons: 'icons/normal.svg',
       action: {
         default_title: '__MSG_app_name__',
-        default_icon: {
-          32: 'icons/32.png',
-          48: 'icons/48.png',
-          64: 'icons/64.png',
-          128: 'icons/128.png',
-        },
+        default_icon: 'icons/normal.svg'
       },
       content_security_policy: {
         extension_pages: "script-src 'self'; object-src 'self'",
