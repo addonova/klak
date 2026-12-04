@@ -157,3 +157,30 @@
     background-position-x: -690px;
   }
 }
+
+.analog-clock {
+  top: 47% !important;
+}
+
+.hand.hour {
+  width: 8px;
+  margin-left: -4px;
+  background: #f0f6f9;
+}
+
+.hand.minute {
+  width: 5px;
+  margin-left: -2.5px;
+  background: #ffe3c2;
+}
+
+.hand.second {
+  width: 2px;
+  margin-left: -1px;
+  background: #f3774d;
+}
+
+.clock-center {
+  background: #ffb058;
+  box-shadow: 0 0 0 4px #f3774d;
+}
