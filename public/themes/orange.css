@@ -357,3 +357,27 @@
 .fireflys {
   animation: spin 120s linear infinite;
 }
+
+.hand.hour {
+  width: 8px;
+  margin-left: -4px;
+  background: #ffffff;
+}
+
+.hand.minute {
+  width: 5px;
+  margin-left: -2.5px;
+  background: #ffc46b;
+}
+
+.hand.second {
+  width: 2px;
+  margin-left: -1px;
+  background: #ffe4c4;
+  box-shadow: 0 0 10px #ffc46b;
+}
+
+.clock-center {
+  background: #ffc46b;
+  box-shadow: 0 0 0 4px #f9b042;
+}
