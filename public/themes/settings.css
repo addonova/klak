@@ -150,6 +150,13 @@ body {
   padding: 0px 8px;
 }
 
+.settings .opened .theme-box .time-check .time-option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
 .settings .opened .theme-box .time-check .input, .fullscreen {
   display: flex;
   cursor: pointer;
