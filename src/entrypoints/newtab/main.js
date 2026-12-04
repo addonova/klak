@@ -11,6 +11,8 @@ const THEMES = [
   'normal', 'tea', 'orange', 'galaxy', 'neo', 'boss', 'pop', 'retro', 'glow', 'begging', 'gravity', 'scenery'
 ];
 
+const clock = {};
+
 function asset(path) {
   return runtime.getURL(path.replace(/^\//, ''));
 }
@@ -48,21 +50,73 @@ function applyTheme(name) {
   return themeName;
 }
 
-function startClock() {
-  const update = () => {
-    const date = new Date();
-    const twelveHour = localStorage.twelveHourFormat === 'true';
-    let hours = date.getHours();
-    const minutes = String(date.getMinutes()).padStart(2, '0');
-    if (twelveHour) {
-      hours = ((hours + 11) % 12) + 1;
-      $('.time').textContent = `${hours}:${minutes}`;
-    } else {
-      $('.time').textContent = `${String(hours).padStart(2, '0')}:${minutes}`;
-    }
+function buildAnalogClock() {
+  clock.hour = $('.hand.hour');
+  clock.minute = $('.hand.minute');
+  clock.second = $('.hand.second');
+}
+
+function updateDigital(date) {
+  const twelveHour = localStorage.twelveHourFormat === 'true';
+  const minutes = String(date.getMinutes()).padStart(2, '0');
+  let hours = date.getHours();
+  const display = $('.time');
+  if (!display) return;
+
+  if (twelveHour) {
+    hours = ((hours + 11) % 12) + 1;
+    display.textContent = `${hours}:${minutes}`;
+  } else {
+    display.textContent = `${String(hours).padStart(2, '0')}:${minutes}`;
+  }
+}
+
+function updateAnalog(date) {
+  if (!clock.hour || !clock.minute || !clock.second) return;
+
+  const seconds = date.getSeconds() + date.getMilliseconds() / 1000;
+  const minutes = date.getMinutes() + seconds / 60;
+  const hours = (date.getHours() % 12) + minutes / 60;
+
+  clock.hour.style.transform = `rotate(${hours * 30}deg)`;
+  clock.minute.style.transform = `rotate(${minutes * 6}deg)`;
+  clock.second.style.transform = `rotate(${seconds * 6}deg)`;
+}
+
+function applyClockMode(mode) {
+  const analog = mode === 'analog';
+  const container = $('.container');
+
+  if (container) container.classList.toggle('clock-analog', analog);
+  $('.hours-toggle')?.classList.toggle('hide', analog);
+  $('.hours-line')?.classList.toggle('hide', analog);
+  updateDigital(new Date());
+  updateAnalog(new Date());
+
+  if (analog) startAnalogLoop();
+  else stopAnalogLoop();
+}
+
+let analogRunning = false;
+
+function startAnalogLoop() {
+  if (analogRunning) return;
+  analogRunning = true;
+  const step = () => {
+    if (!analogRunning) return;
+    updateAnalog(new Date());
+    requestAnimationFrame(step);
   };
-  update();
-  setInterval(update, 1000);
+  requestAnimationFrame(step);
+}
+
+function stopAnalogLoop() {
+  analogRunning = false;
+}
+
+function startClock() {
+  updateDigital(new Date());
+  setInterval(() => updateDigital(new Date()), 1000);
 }
 
 async function initThemes() {
@@ -101,7 +155,9 @@ async function initTooltip() {
 
 function initSettings() {
   const timeFormat = localStorage.twelveHourFormat;
-  $('.checked').classList.toggle('hide', timeFormat !== undefined ? timeFormat === 'true' : false);
+  const clockMode = localStorage.clockMode ?? 'digital';
+  $('.hours-checked')?.classList.toggle('hide', timeFormat === 'true');
+  $('.analog-checked')?.classList.toggle('hide', clockMode !== 'analog');
 
   $('.closed').addEventListener('click', () => {
     void storageSet('tip', false);
@@ -116,10 +172,20 @@ function initSettings() {
     $('.opened').classList.remove('show');
   });
 
-  $('.input').addEventListener('click', () => {
+  $('.hours-toggle')?.addEventListener('click', () => {
     const twelveHour = localStorage.twelveHourFormat === 'true';
     localStorage.twelveHourFormat = twelveHour ? 'false' : 'true';
-    $('.checked').classList.toggle('hide', !twelveHour);
+    $('.hours-checked')?.classList.toggle('hide', !twelveHour);
+    updateDigital(new Date());
+    updateAnalog(new Date());
+  });
+
+  $('.analog-toggle')?.addEventListener('click', () => {
+    const isAnalog = (localStorage.clockMode ?? 'digital') === 'analog';
+    const next = isAnalog ? 'digital' : 'analog';
+    localStorage.clockMode = next;
+    $('.analog-checked')?.classList.toggle('hide', next !== 'analog');
+    applyClockMode(next);
   });
 
   document.querySelectorAll('.themes .theme').forEach((el) => {
@@ -165,13 +231,31 @@ async function load() {
     { tag: 'div', class: 'time' },
     {
       tag: 'div',
+      class: 'analog-clock',
+      children: [
+        {
+          tag: 'div',
+          class: 'clock-face',
+          children: [
+            { tag: 'div', class: 'hand hour' },
+            { tag: 'div', class: 'hand minute' },
+            { tag: 'div', class: 'hand second' },
+            { tag: 'div', class: 'clock-center' },
+          ],
+        },
+      ],
+    },
+    {
+      tag: 'div',
       class: 'waves',
       children: [{ tag: 'div', class: 'wave', repeat: 5 }],
     },
   ], $('.template'));
 
   initTranslate();
+  buildAnalogClock();
   startClock();
+  applyClockMode(localStorage.clockMode ?? 'digital');
   await initThemes();
   await initTooltip();
   initSettings();
