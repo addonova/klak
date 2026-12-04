@@ -72,3 +72,34 @@
   font-family: "boss", cursive;
   color: white;
 }
+
+.hand {
+  border-radius: 1px;
+}
+
+.hand.hour {
+  width: 6px;
+  margin-left: -3px;
+  height: 25%;
+  background: #ffffff;
+}
+
+.hand.minute {
+  width: 3px;
+  margin-left: -1.5px;
+  height: 35%;
+  background: #ffffff;
+}
+
+.hand.second {
+  width: 1px;
+  margin-left: -0.5px;
+  height: 42%;
+  background: #ffffff;
+  box-shadow: 0 0 8px #ffffff;
+}
+
+.clock-center {
+  background: #ffffff;
+  box-shadow: 0 0 0 3px #000000, 0 0 0 5px #ffffff;
+}
