@@ -30,3 +30,21 @@
   font-family: cursive, sans-serif;
   color: #f0f6f9;
 }
+
+.hand.hour {
+  width: 8px;
+  margin-left: -4px;
+  background: #f0f6f9;
+}
+
+.hand.second {
+  width: 2px;
+  margin-left: -1px;
+  height: 40%;
+  background: #ffd166;
+}
+
+.clock-center {
+  background: #03a9f4;
+  box-shadow: 0 0 0 4px #f0f6f9;
+}
