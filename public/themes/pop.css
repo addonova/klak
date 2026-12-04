@@ -56,3 +56,37 @@
   font-family: "pop", cursive;
   color: #f0f6f9;
 }
+
+.hand {
+  border: 3px solid #231f20;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.hand.hour {
+  width: 14px;
+  margin-left: -7px;
+  height: 27%;
+  background: #F9A22C;
+}
+
+.hand.minute {
+  width: 10px;
+  margin-left: -5px;
+  height: 35%;
+  background: #E74325;
+}
+
+.hand.second {
+  width: 4px;
+  margin-left: -2px;
+  border-radius: 4px;
+  background: #277355;
+}
+
+.clock-center {
+  background: #E74325;
+  border: 3px solid #231f20;
+  box-sizing: border-box;
+  box-shadow: none;
+}
