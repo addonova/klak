@@ -147,6 +147,36 @@
   animation: spin 5s linear infinite;
 }
 
+.analog-clock {
+  top: 40% !important;
+}
+
+.hand.hour {
+  width: 7px;
+  margin-left: -3.5px;
+  background: linear-gradient(180deg, #ffffff, #38495a);
+  box-shadow: 0 0 10px rgba(15, 150, 239, 0.6);
+}
+
+.hand.minute {
+  width: 4px;
+  margin-left: -2px;
+  background: linear-gradient(180deg, #dbdde0, #0f96ef);
+  box-shadow: 0 0 10px rgba(15, 150, 239, 0.6);
+}
+
+.hand.second {
+  width: 2px;
+  margin-left: -1px;
+  background: #51AFFF;
+  box-shadow: 0 0 12px #51AFFF;
+}
+
+.clock-center {
+  background: #ffffff;
+  box-shadow: 0 0 0 4px #0f96ef, 0 0 20px #51AFFF;
+}
+
 .time {
   width: auto;
   height: auto;
