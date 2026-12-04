@@ -5,13 +5,15 @@ export default defineConfig({
   browserApi: 'bundle',
   minify: false,
   sourcemap: false,
-  manifest: ({ browser }) => {
+  manifest: ({ browser, mode }) => {
     const base = {
       name: '__MSG_app_name__',
       version: '4.0.0',
       description: '__MSG_app_description__',
       default_locale: 'en',
-      homepage_url: 'https://www.codehemu.in/2025/10/wave-clock.html',
+      ...(mode === 'production'
+        ? { homepage_url: 'https://www.codehemu.in/2025/10/wave-clock.html' }
+        : {}),
       permissions: ['storage'],
       short_name: '__MSG_app_short_name__',
       icons: 'icons/normal.svg',
