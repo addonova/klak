@@ -1,6 +1,6 @@
 # Klak - New Tab
 
-Klak is a minimal, customizable new-tab browser extension with a digital clock and animated themes, built with [Addonova](https://github.com/addonova/addonova).
+Klak is a minimal, customizable new-tab browser extension with digital and analog clocks, selectable time formats, and animated themes, built with [Addonova](https://github.com/addonova/addonova).
 
 
 ## Scripts
