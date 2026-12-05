@@ -10,7 +10,7 @@ export default defineConfig({
       name: '__MSG_app_name__',
       version: '4.1.0',
       description: '__MSG_app_description__',
-      default_locale: 'en',
+      default_locale: browser == 'naver'? 'ko':'en',
       ...(mode === 'production'
         ? { homepage_url: 'https://www.codehemu.in/2025/10/wave-clock.html' }
         : {}),
