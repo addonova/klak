@@ -12,7 +12,7 @@
 | <img src="https://raw.githubusercontent.com/addonova/.github/refs/heads/main/profile/image/browser/edge.png" alt="Get Klak - New Tab for Microsoft Edge"> | <a href="https://microsoftedge.microsoft.com/addons/detail/klak-new-tab/efhdkicldnpbahdeonlddciolplijoeh">Edge Add-ons</a> | Stable & Development Versions Available
 | <img src="https://raw.githubusercontent.com/addonova/.github/refs/heads/main/profile/image/browser/firefox.png" height="50" alt="Get Klak - New Tab for Firefox"> | <a href="https://addons.mozilla.org/en-US/firefox/addon/klak-new-tab/">Opera Add-ons</a> | Stable & Development Versions Available
 | <img src="https://raw.githubusercontent.com/addonova/.github/refs/heads/main/profile/image/browser/chrome.png" alt="Get Klak - New Tab for chrome"> | <a href="https://chromewebstore.google.com/detail/klak-new-tab/aiedbcgelehdnojllldckpdjfkpmehap">Chrome Web Store</a> | Stable & Development Versions Available
-| <img src="https://raw.githubusercontent.com/addonova/.github/refs/heads/main/profile/image/browser/github.png" height="50" alt="Get Klak - New Tab through GitHub"> | <a href="https://github.com/code-hemu/volume-booster/releases">GitHub - Releases</a> | Development versions on Chromium MV3, Micreosoft Edge, Opera, and NAVER Whale.
+| <img src="https://raw.githubusercontent.com/addonova/.github/refs/heads/main/profile/image/browser/github.png" height="50" alt="Get Klak - New Tab through GitHub"> | <a href="https://github.com/addonova/klak/releases">GitHub - Releases</a> | Development versions on Chromium MV3, Micreosoft Edge, Opera, and NAVER Whale.
 
 </div>
 
