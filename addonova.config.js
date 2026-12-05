@@ -8,7 +8,7 @@ export default defineConfig({
   manifest: ({ browser, mode }) => {
     const base = {
       name: '__MSG_app_name__',
-      version: '4.0.0',
+      version: '4.1.0',
       description: '__MSG_app_description__',
       default_locale: 'en',
       ...(mode === 'production'
