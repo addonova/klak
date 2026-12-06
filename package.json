@@ -13,6 +13,8 @@
   },
   "scripts": {
     "dev": "addonova dev --browser chrome",
+    "dev:edge": "addonova dev --browser edge",
+    "dev:firefox": "addonova dev --browser firefox",
     "build": "addonova clean && addonova build",
     "pack": "addonova pack",
     "validate": "addonova validate"
