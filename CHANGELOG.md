@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [4.1.1] - 2026-12-12
+
+### Fixed
+
+- Uninstall URL is now set correctly on startup.
+
 ## [4.1.0] - 2026-12-05
 
 ### Added
@@ -42,6 +48,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fullscreen action for the new tab page.
 - First-run tooltip and multi-language support.
 
-[Unreleased]: https://github.com/code-hemu/klak-newtab/compare/v4.1.0...HEAD
+[Unreleased]: https://github.com/code-hemu/klak-newtab/compare/v4.1.1...HEAD
+[4.1.1]: https://github.com/code-hemu/klak-newtab/compare/v4.1.0...v4.1.1
 [4.1.0]: https://github.com/code-hemu/klak-newtab/compare/v4.0.0...v4.1.0
 [4.0.0]: https://github.com/code-hemu/klak-newtab/releases/tag/v4.0.0
